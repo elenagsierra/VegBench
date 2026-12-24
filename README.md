@@ -70,5 +70,5 @@ it is available on [HuggingFace](https://huggingface.co/datasets/elenagsierra/Ve
 # Citation & License
 Follow the citation guide at [vegbench.csail.mit.edu/#data-citation](https://vegbench.csail.mit.edu/#data-citation)
 
-Data License:[CC BY 4.0]("https://creativecommons.org/licenses/by/4.0/")
+VegBench License:[CC BY 4.0]("https://creativecommons.org/licenses/by/4.0/")
 Code License: [MIT](https://opensource.org/license/mit)
