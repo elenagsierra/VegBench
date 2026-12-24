@@ -27,5 +27,3 @@ reproducibility/rasters/
         ├── ...
         └── wc2.1_30s_bio_19.tif
 ```
-
-The boundary is supplied; the raster directory must be populated separately.
