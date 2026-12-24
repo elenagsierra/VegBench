@@ -1,6 +1,6 @@
 # Prepare model weights
 
-Prepare only the weights needed by your selected models. Run commands from
+Prepares only the weights needed by your selected models. Run commands from
 `vegbench/` after the [project setup](../README.md).
 
 ## Steps
