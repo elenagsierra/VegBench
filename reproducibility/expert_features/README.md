@@ -1,11 +1,11 @@
 # Prepare expert raster features
 
-Run commands from `vegbench/` after the [project setup](../README.md).
+Run these commands from `vegbench/` after completing the [project setup](../README.md).
 
 ## Steps
 
 1. Ensure `gdalbuildvrt` is on `PATH`. Copernicus downloads also need the `aws`
-   CLI; AWS credentials are not required.
+   CLI (AWS credentials are not required for this download).
 
 2. Download the elevation and soil rasters:
 
@@ -27,11 +27,11 @@ Run commands from `vegbench/` after the [project setup](../README.md).
    uv run reproducibility/b_generate_inputs/ii_generate_embeddings/launch.py --mode coregistered --models Baselines
    ```
 
-   Center-pixel features also need the downloaded imagery. Static raster and
-   coordinate features are shared from `embeddings_fixed/Baselines/` in both
-   modes. Add `--submitit` to submit jobs using `.env` resources.
+   Center-pixel features also need the downloaded remote sensing imagery. Baselines that don't change
+   when the co-registration strategy is fixed versus co-registered are stored by default in `embeddings_fixed/Baselines/`.
+   Add `--submitit` to submit jobs using `.env` defaults.
 
-5. Continue with [other embeddings](../b_generate_inputs/ii_generate_embeddings/README.md)
+6. Continue with [other embeddings](../b_generate_inputs/ii_generate_embeddings/README.md)
    or [prediction](../c_run_prediction/README.md) once the required features are ready.
 
 ## Extraction options
