@@ -1,0 +1,14 @@
+{
+  "name": "tessera_v1",
+  "display_name": "TESSERA v1",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings/TESSERA_V1/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 128,
+    "digits": 3
+  }
+}

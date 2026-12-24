@@ -1,0 +1,8 @@
+{
+  "name": "lat_lon",
+  "display_name": "Latitude and longitude",
+  "kind": "coordinates",
+  "output": {
+    "directory": "Baselines/LAT_LON"
+  }
+}

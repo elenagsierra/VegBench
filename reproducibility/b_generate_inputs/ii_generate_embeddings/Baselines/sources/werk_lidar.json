@@ -1,0 +1,45 @@
+{
+  "name": "werk_lidar",
+  "display_name": "NASA WERK lidar",
+  "kind": "raster",
+  "inputs": {
+    "glob": "werk_lidar/*.tif",
+    "expected_files": [
+      "california_statewide_30m_aspect_epsg3310.tif",
+      "california_statewide_30m_cc_all_2_4_epsg3310.tif",
+      "california_statewide_30m_cc_all_4_8_epsg3310.tif",
+      "california_statewide_30m_cc_all_ge2_epsg3310.tif",
+      "california_statewide_30m_cc_first_2_4_epsg3310.tif",
+      "california_statewide_30m_cc_first_4_8_epsg3310.tif",
+      "california_statewide_30m_cc_first_ge2_epsg3310.tif",
+      "california_statewide_30m_chm_epsg3310.tif",
+      "california_statewide_30m_dsm_epsg3310.tif",
+      "california_statewide_30m_dtm_epsg3310.tif",
+      "california_statewide_30m_kurtosis_first_epsg3310.tif",
+      "california_statewide_30m_p10_first_epsg3310.tif",
+      "california_statewide_30m_p25_first_epsg3310.tif",
+      "california_statewide_30m_p50_first_epsg3310.tif",
+      "california_statewide_30m_p75_first_epsg3310.tif",
+      "california_statewide_30m_p90_first_epsg3310.tif",
+      "california_statewide_30m_p95_first_epsg3310.tif",
+      "california_statewide_30m_p99_first_epsg3310.tif",
+      "california_statewide_30m_sd_first_epsg3310.tif",
+      "california_statewide_30m_skewness_first_epsg3310.tif",
+      "california_statewide_30m_slope_epsg3310.tif"
+    ]
+  },
+  "sampling": {
+    "method": "nearest",
+    "bands": "all"
+  },
+  "output": {
+    "directory": "Baselines/WERK_LIDAR",
+    "column_prefix": "werk_",
+    "strip_prefix": "california_statewide_30m_",
+    "strip_suffix": "_epsg3310",
+    "valid_range": [
+      -500,
+      9000
+    ]
+  }
+}

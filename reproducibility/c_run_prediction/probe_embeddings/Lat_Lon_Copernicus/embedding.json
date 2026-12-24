@@ -1,0 +1,19 @@
+{
+  "name": "lat_lon_copernicus",
+  "display_name": "Latitude/longitude + Copernicus GLO-30",
+  "default_source": "global",
+  "sources": {
+    "global": {
+      "components": [
+        {
+          "embedding": "lat_lon",
+          "source": "global"
+        },
+        {
+          "embedding": "copernicus_glo30",
+          "source": "global"
+        }
+      ]
+    }
+  }
+}

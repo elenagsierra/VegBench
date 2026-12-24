@@ -1,0 +1,21 @@
+{
+  "name": "copernicus_glo30",
+  "display_name": "Copernicus DEM GLO-30 (2021)",
+  "kind": "raster",
+  "inputs": {
+    "glob": "copernicus_glo30/copernicus_glo30.vrt",
+    "expected_files": [
+      "copernicus_glo30.vrt"
+    ]
+  },
+  "sampling": {
+    "method": "nearest",
+    "bands": [
+      1
+    ]
+  },
+  "output": {
+    "directory": "Baselines/COPERNICUS_GLO30",
+    "column_name": "copernicus_elevation_m"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "prithvi_v2_hls",
+  "display_name": "Prithvi-EO-2.0 600M-TL four-observation HLS",
+  "default_source": "hls",
+  "sources": {
+    "hls": "embeddings/PrithviV2/hls/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 1280,
+    "digits": 4
+  }
+}

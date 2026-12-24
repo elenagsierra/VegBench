@@ -1,0 +1,15 @@
+{
+  "name": "lat_lon",
+  "display_name": "Latitude and longitude",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings_fixed/Baselines/LAT_LON/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "longitude",
+      "latitude"
+    ],
+    "categorical": []
+  }
+}

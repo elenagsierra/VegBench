@@ -1,0 +1,14 @@
+{
+  "name": "mosaiks",
+  "display_name": "MOSAIKS",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/MOSAIKS/naip/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 8192,
+    "digits": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "copernicus_glo30",
+  "display_name": "Copernicus DEM GLO-30 (2021)",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings_fixed/Baselines/COPERNICUS_GLO30/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "copernicus_elevation_m"
+    ],
+    "categorical": []
+  }
+}

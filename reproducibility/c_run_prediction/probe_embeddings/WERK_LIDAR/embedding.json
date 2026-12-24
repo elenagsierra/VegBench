@@ -1,0 +1,34 @@
+{
+  "name": "werk_lidar",
+  "display_name": "NASA WERK lidar",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings_fixed/Baselines/WERK_LIDAR/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "werk_aspect",
+      "werk_cc_all_2_4",
+      "werk_cc_all_4_8",
+      "werk_cc_all_ge2",
+      "werk_cc_first_2_4",
+      "werk_cc_first_4_8",
+      "werk_cc_first_ge2",
+      "werk_chm",
+      "werk_dsm",
+      "werk_dtm",
+      "werk_kurtosis_first",
+      "werk_p10_first",
+      "werk_p25_first",
+      "werk_p50_first",
+      "werk_p75_first",
+      "werk_p90_first",
+      "werk_p95_first",
+      "werk_p99_first",
+      "werk_sd_first",
+      "werk_skewness_first",
+      "werk_slope"
+    ],
+    "categorical": []
+  }
+}

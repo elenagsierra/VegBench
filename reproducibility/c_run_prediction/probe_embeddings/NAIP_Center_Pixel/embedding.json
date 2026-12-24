@@ -1,0 +1,17 @@
+{
+  "name": "naip_center_pixel",
+  "display_name": "NAIP center pixel",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/Baselines/NAIP_CENTER_PIXEL/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "naip_r",
+      "naip_g",
+      "naip_b",
+      "naip_n"
+    ],
+    "categorical": []
+  }
+}

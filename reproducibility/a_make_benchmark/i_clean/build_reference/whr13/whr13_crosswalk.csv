@@ -1,0 +1,63 @@
+cwhr_code,cwhr_name,whr13_code,whr13_name
+ADS,Alpine-Dwarf Shrub,70,Shrub
+AGS,Annual Grassland,60,Herbaceous
+ASC,Alkali Desert Scrub,41,Desert Shrub
+ASP,Aspen,51,Hardwood Forest
+BAR,Barren,20,Barren/Other
+BBR,Bitterbrush,70,Shrub
+BOP,Blue Oak-Foothill Pine,52,Hardwood Woodland
+BOW,Blue Oak Woodland,52,Hardwood Woodland
+COW,Coastal Oak Woodland,52,Hardwood Woodland
+CPC,Closed-Cone Pine-Cypress,31,Conifer Forest
+CRC,Chamise-Redshank Chaparral,70,Shrub
+CRP,Cropland,10,Agriculture
+CSC,Coastal Scrub,70,Shrub
+DFR,Douglas Fir,31,Conifer Forest
+DGR,Dryland Grain Crops,10,Agriculture
+DOR,Deciduous Orchard,10,Agriculture
+DRI,Desert Riparian,42,Desert Woodland
+DSC,Desert Scrub,41,Desert Shrub
+DSS,Desert Succulent Shrub,41,Desert Shrub
+DSW,Desert Wash,41,Desert Shrub
+EOR,Evergreen Orchard,10,Agriculture
+EPN,Eastside Pine,31,Conifer Forest
+EST,Estuarine,90,Water
+EUC,Eucalyptus,52,Hardwood Woodland
+FEW,Fresh Emergent Wetland,100,Wetland
+IGR,Irrigated Grain Crops,10,Agriculture
+IRF,Irrigated Row and Field Crops,10,Agriculture
+IRH,Irrigated Hayfield,10,Agriculture
+JPN,Jeffrey Pine,31,Conifer Forest
+JST,Joshua Tree,42,Desert Woodland
+JUN,Juniper,32,Conifer Woodland
+KMC,Klamath Mixed Conifer,31,Conifer Forest
+LAC,Lacustrine,90,Water
+LPN,Lodgepole Pine,31,Conifer Forest
+LSG,Low Sage,70,Shrub
+MAR,Marine,90,Water
+MCH,Mixed Chaparral,70,Shrub
+MCP,Montane Chaparral,70,Shrub
+MHC,Montane Hardwood-Conifer,31,Conifer Forest
+MHW,Montane Hardwood,51,Hardwood Forest
+MRI,Montane Riparian,51,Hardwood Forest
+OVN,Orchard - Vineyard,10,Agriculture
+PAS,Pasture,60,Herbaceous
+PGS,Perennial Grassland,60,Herbaceous
+PJN,Pinyon-Juniper,32,Conifer Woodland
+POS,Palm Oasis,42,Desert Woodland
+PPN,Ponderosa Pine,31,Conifer Forest
+RDW,Redwood,31,Conifer Forest
+RFR,Red Fir,31,Conifer Forest
+RIC,Rice,10,Agriculture
+RIV,Riverine,90,Water
+SCN,Subalpine Conifer,31,Conifer Forest
+SEW,Saline Emergent Wetland,100,Wetland
+SGB,Sagebrush,70,Shrub
+SMC,Sierran Mixed Conifer,31,Conifer Forest
+URB,Urban,80,Urban
+VIN,Vineyard,10,Agriculture
+VOW,Valley Oak Woodland,52,Hardwood Woodland
+VRI,Valley Foothill Riparian,52,Hardwood Woodland
+WAT,Water,90,Water
+WFR,White Fir,31,Conifer Forest
+WTM,Wet Meadow,100,Wetland

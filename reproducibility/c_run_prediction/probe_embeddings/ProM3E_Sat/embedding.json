@@ -1,0 +1,14 @@
+{
+  "name": "prom3e_sat",
+  "display_name": "ProM3E-Sat (all hidden tokens)",
+  "default_source": "sentinel",
+  "sources": {
+    "sentinel": "embeddings/ProM3E_Sat/sentinel/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 7168,
+    "digits": 4
+  }
+}

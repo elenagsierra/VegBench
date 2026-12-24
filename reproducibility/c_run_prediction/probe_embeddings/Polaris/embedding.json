@@ -1,0 +1,53 @@
+{
+  "name": "polaris",
+  "display_name": "POLARIS soil properties",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings_fixed/Baselines/POLARIS/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "polaris_clay_mean_0_5",
+      "polaris_clay_mean_5_15",
+      "polaris_clay_mean_15_30",
+      "polaris_clay_mean_30_60",
+      "polaris_sand_mean_0_5",
+      "polaris_sand_mean_5_15",
+      "polaris_sand_mean_15_30",
+      "polaris_sand_mean_30_60",
+      "polaris_silt_mean_0_5",
+      "polaris_silt_mean_5_15",
+      "polaris_silt_mean_15_30",
+      "polaris_silt_mean_30_60",
+      "polaris_ph_mean_0_5",
+      "polaris_ph_mean_5_15",
+      "polaris_ph_mean_15_30",
+      "polaris_ph_mean_30_60",
+      "polaris_om_mean_0_5",
+      "polaris_om_mean_5_15",
+      "polaris_om_mean_15_30",
+      "polaris_om_mean_30_60",
+      "polaris_bd_mean_0_5",
+      "polaris_bd_mean_5_15",
+      "polaris_bd_mean_15_30",
+      "polaris_bd_mean_30_60",
+      "polaris_ksat_mean_0_5",
+      "polaris_ksat_mean_5_15",
+      "polaris_ksat_mean_15_30",
+      "polaris_ksat_mean_30_60",
+      "polaris_theta_s_mean_0_5",
+      "polaris_theta_s_mean_5_15",
+      "polaris_theta_s_mean_15_30",
+      "polaris_theta_s_mean_30_60",
+      "polaris_alpha_mean_0_5",
+      "polaris_alpha_mean_5_15",
+      "polaris_alpha_mean_15_30",
+      "polaris_alpha_mean_30_60",
+      "polaris_n_mean_0_5",
+      "polaris_n_mean_5_15",
+      "polaris_n_mean_15_30",
+      "polaris_n_mean_30_60"
+    ],
+    "categorical": []
+  }
+}

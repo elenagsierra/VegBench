@@ -1,0 +1,16 @@
+{
+  "name": "dinov3_sat",
+  "display_name": "DINOv3-Sat",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/DINOv3_Sat/naip/embeddings.parquet",
+    "sentinel": "embeddings/DINOv3_Sat/sentinel/embeddings.parquet",
+    "landsat": "embeddings/DINOv3_Sat/landsat/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 1024,
+    "digits": 4
+  }
+}

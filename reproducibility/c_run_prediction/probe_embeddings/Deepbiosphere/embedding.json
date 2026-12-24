@@ -1,0 +1,14 @@
+{
+  "name": "deepbiosphere",
+  "display_name": "Deepbiosphere",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/Deepbiosphere/naip/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 2048,
+    "digits": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "alphaearth",
+  "display_name": "AlphaEarth",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings/alphaearth/alphaearth_embeddings.parquet"
+  },
+  "features": {
+    "prefix": "A",
+    "start": 0,
+    "count": 64,
+    "digits": 2
+  },
+  "required_values": {
+    "alphaearth_status": "ok"
+  }
+}

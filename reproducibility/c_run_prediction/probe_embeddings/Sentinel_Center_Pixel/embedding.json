@@ -1,0 +1,25 @@
+{
+  "name": "sentinel_center_pixel",
+  "display_name": "Sentinel-2 center pixel",
+  "default_source": "sentinel",
+  "sources": {
+    "sentinel": "embeddings/Baselines/SENTINEL_CENTER_PIXEL/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "sentinel_b1",
+      "sentinel_b2",
+      "sentinel_b3",
+      "sentinel_b4",
+      "sentinel_b5",
+      "sentinel_b6",
+      "sentinel_b7",
+      "sentinel_b8",
+      "sentinel_b8a",
+      "sentinel_b9",
+      "sentinel_b11",
+      "sentinel_b12"
+    ],
+    "categorical": []
+  }
+}

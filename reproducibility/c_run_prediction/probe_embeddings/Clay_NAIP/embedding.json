@@ -1,0 +1,18 @@
+{
+  "name": "clay_naip",
+  "display_name": "Clay v1.5 NAIP",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/Clay/naip/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 1024,
+    "digits": 4,
+    "allow_missing": true
+  },
+  "required_values": {
+    "clay_product": "clay-v1-5-naip-2"
+  }
+}

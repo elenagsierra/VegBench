@@ -1,0 +1,14 @@
+{
+  "name": "taxabind_sat",
+  "display_name": "TaxaBind-Sat",
+  "default_source": "sentinel",
+  "sources": {
+    "sentinel": "embeddings/TaxaBind_Sat/sentinel/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 512,
+    "digits": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "satclip",
+  "display_name": "SatCLIP",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings/SatCLIP/satclip_embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 256,
+    "digits": 3
+  }
+}

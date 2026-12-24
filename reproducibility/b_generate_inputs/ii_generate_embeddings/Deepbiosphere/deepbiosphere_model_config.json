@@ -1,0 +1,17 @@
+{
+  "year": "2012",
+  "state": "ca",
+  "dataset_name": "big_cali_2012",
+  "datatype": "joint_naip_bioclim",
+  "pretrain": "none",
+  "band": 9,
+  "lr": 0.0001,
+  "model": "joint_tresnet_m",
+  "exp_id": "band_9_joint_tresnet_0001",
+  "loss": "BCEScaled",
+  "nspecs": 2221,
+  "ngens": 878,
+  "nfams": 153,
+  "nrasters": 19,
+  "image_stats": "naip_2012"
+}

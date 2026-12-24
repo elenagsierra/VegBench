@@ -1,0 +1,19 @@
+{
+  "name": "olmoearth_v1_3",
+  "display_name": "OlmoEarth v1.3 annual hosted embeddings",
+  "default_source": "global",
+  "sources": {
+    "global": "embeddings/OlmoEarth_V1_3/global/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 128,
+    "digits": 3
+  },
+  "required_values": {
+    "olmoearth_status": "ok",
+    "olmoearth_product": "olmoearth-v1-3-embeddings",
+    "olmoearth_dimensions": 128
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "landsat_center_pixel",
+  "display_name": "Landsat center pixel",
+  "default_source": "landsat",
+  "sources": {
+    "landsat": "embeddings/Baselines/LANDSAT_CENTER_PIXEL/embeddings.parquet"
+  },
+  "features": {
+    "columns": [
+      "landsat_blue",
+      "landsat_green",
+      "landsat_red",
+      "landsat_nir08",
+      "landsat_swir16",
+      "landsat_swir22"
+    ],
+    "categorical": []
+  }
+}

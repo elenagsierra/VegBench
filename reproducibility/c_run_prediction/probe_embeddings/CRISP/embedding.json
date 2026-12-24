@@ -1,0 +1,14 @@
+{
+  "name": "crisp",
+  "display_name": "CRISP",
+  "default_source": "naip",
+  "sources": {
+    "naip": "embeddings/CRISP/naip/embeddings.parquet"
+  },
+  "features": {
+    "prefix": "embedding_",
+    "start": 0,
+    "count": 512,
+    "digits": 3
+  }
+}

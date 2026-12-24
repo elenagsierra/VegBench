@@ -1,0 +1,10 @@
+dataset_id,project_code,map_year,metadata_path,notes
+ds200,YOSE,1997,maps/ds200/bios_metadata.html,Aerial imagery collected in 1997; YOSE metadata keyword.
+ds2859,LABE,2009,maps/ds2859/bios_metadata.html,Lava Beds mapping based on aerial photographs collected in 2009.
+ds169,PORE,,maps/ds169/bios_metadata.html,PORE keyword; imagery varies by area so no single year is assigned.
+ds3130,MMWD,2014,maps/ds3130/bios_metadata.html,MMWD update interpreted 2014 imagery; work performed in 2015.
+ds984,SEKI,2000;2001,maps/ds984/bios_metadata.html,Sequoia and Kings Canyon imagery acquired in July 2000 and 2001; polygon-specific year unknown.
+ds2877,,2016,maps/ds2877/bios_metadata.html,Mapping used a base of 2016 NAIP imagery; project code not established.
+ds2691,SONO,2013,maps/ds2691/bios_metadata.html,Sonoma map represents landscape conditions in 2013.
+ds2960,MARIN,2018,maps/ds2960/bios_metadata.html,Primary aerial imagery collected in summer 2018; 2014 imagery also used as reference.
+ds3131,SASU,,maps/ds3131/bios_metadata.html,Santa Susana mapping phases used 2018 and 2020 NAIP; no polygon-specific year assigned.

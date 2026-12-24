@@ -1,0 +1,59 @@
+{
+  "name": "polaris",
+  "display_name": "POLARIS soil properties",
+  "kind": "raster",
+  "inputs": {
+    "glob": "polaris/vrts/*.vrt",
+    "expected_files": [
+      "polaris_alpha_mean_0_5.vrt",
+      "polaris_alpha_mean_5_15.vrt",
+      "polaris_alpha_mean_15_30.vrt",
+      "polaris_alpha_mean_30_60.vrt",
+      "polaris_bd_mean_0_5.vrt",
+      "polaris_bd_mean_5_15.vrt",
+      "polaris_bd_mean_15_30.vrt",
+      "polaris_bd_mean_30_60.vrt",
+      "polaris_clay_mean_0_5.vrt",
+      "polaris_clay_mean_5_15.vrt",
+      "polaris_clay_mean_15_30.vrt",
+      "polaris_clay_mean_30_60.vrt",
+      "polaris_ksat_mean_0_5.vrt",
+      "polaris_ksat_mean_5_15.vrt",
+      "polaris_ksat_mean_15_30.vrt",
+      "polaris_ksat_mean_30_60.vrt",
+      "polaris_n_mean_0_5.vrt",
+      "polaris_n_mean_5_15.vrt",
+      "polaris_n_mean_15_30.vrt",
+      "polaris_n_mean_30_60.vrt",
+      "polaris_om_mean_0_5.vrt",
+      "polaris_om_mean_5_15.vrt",
+      "polaris_om_mean_15_30.vrt",
+      "polaris_om_mean_30_60.vrt",
+      "polaris_ph_mean_0_5.vrt",
+      "polaris_ph_mean_5_15.vrt",
+      "polaris_ph_mean_15_30.vrt",
+      "polaris_ph_mean_30_60.vrt",
+      "polaris_sand_mean_0_5.vrt",
+      "polaris_sand_mean_5_15.vrt",
+      "polaris_sand_mean_15_30.vrt",
+      "polaris_sand_mean_30_60.vrt",
+      "polaris_silt_mean_0_5.vrt",
+      "polaris_silt_mean_5_15.vrt",
+      "polaris_silt_mean_15_30.vrt",
+      "polaris_silt_mean_30_60.vrt",
+      "polaris_theta_s_mean_0_5.vrt",
+      "polaris_theta_s_mean_5_15.vrt",
+      "polaris_theta_s_mean_15_30.vrt",
+      "polaris_theta_s_mean_30_60.vrt"
+    ]
+  },
+  "sampling": {
+    "method": "nearest",
+    "bands": [
+      1
+    ]
+  },
+  "output": {
+    "directory": "Baselines/POLARIS"
+  }
+}
