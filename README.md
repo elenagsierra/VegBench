@@ -67,5 +67,8 @@ See the [reproduction guide](reproducibility/README.md) for setup, commands, and
 If you want to train a model with the same remote sensing imagery or pull the same imagery used in the VegBench paper,
 it is available on [HuggingFace](https://huggingface.co/datasets/elenagsierra/VegBench)
 
-# Citation
+# Citation & License
 Follow the citation guide at [vegbench.csail.mit.edu/#data-citation](https://vegbench.csail.mit.edu/#data-citation)
+
+Data License:[CC BY 4.0]("https://creativecommons.org/licenses/by/4.0/")
+Code License: [MIT](https://opensource.org/license/mit)
