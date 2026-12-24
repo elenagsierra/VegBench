@@ -41,8 +41,7 @@ PRs can add model folders in
 and [`probe_embeddings/`](reproducibility/c_run_prediction/probe_embeddings/)
 for models using a single NAIP, Sentinel, or Landsat image per survey, optionally
 with [expert features](reproducibility/expert_features/README.md) and
-[rasters](reproducibility/rasters/README.md). Share generation code and embedding
-configuration; reuse the standard probes. Users with other inputs can supply
+[rasters](reproducibility/rasters/README.md). Users with other inputs can supply
 embeddings or predictions through the two commands above.
 
 # Reproduce Paper Results
