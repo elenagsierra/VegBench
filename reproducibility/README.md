@@ -1,8 +1,8 @@
 # Reproduce the paper results
 
-Run commands from `vegbench/` unless a step says otherwise.
+Commands should be run from `vegbench/` unless a step says otherwise.
 Follow steps **a → b → c → d**. Use the supplied
-   [benchmark.csv](a_make_benchmark/ii_split/benchmark.csv) at to start at step b.
+   [benchmark.csv](a_make_benchmark/ii_split/benchmark.csv) to start at step b.
 
 ## Steps
 
@@ -62,5 +62,5 @@ Follow steps **a → b → c → d**. Use the supplied
 | `c_run_prediction/` | Probe training, image fine-tuning, and cross-input inference. |
 | `d_analyze_results/` | Prediction and expert-map evaluation. |
 | `model_weights/` | Pretrained model files and SatCLIP source. |
-| `expert_features/` | Elevation, soil, and lidar raster inputs. |
+| `expert_features/` | Elevation, soil, and LiDAR raster inputs. |
 | `rasters/` | BioClim rasters and California boundary. |
