@@ -9,7 +9,7 @@ Run commands from `vegbench/` after the [project setup](../README.md) and
    flags, the default includes probes, image fine-tuning, classifier comparisons,
    and temporal experiments, requiring both fixed and coregistered inputs.
 
-2. Preview the experiment grid:
+2. Preview the experiment job array:
 
    ```bash
    uv run reproducibility/c_run_prediction/launch.py --mode plan
