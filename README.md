@@ -21,14 +21,6 @@ vegbench evaluate --benchmark reproducibility/a_make_benchmark/ii_split/benchmar
   --predictions predictions.csv --target alliance
 ```
 
-Test survey IDs and predicted labels are sufficient for full-training evaluation;
-truth and cohort membership come from the benchmark. Reduced training budgets
-require a budget and sampling seed; custom subsets require training IDs.
-For independently predicted hierarchy levels, evaluate one CSV per level using
-`--target LEVEL` and a separate `--output-dir`. Alternatively, add `--fill-in-up`
-to alliance evaluation to derive and score its six ancestor levels. These outputs
-are labeled as alliance-derived predictions; association requires its own predictions.
-
 For embeddings covering all benchmark surveys, provide an NPZ or Parquet file
 with survey IDs and numeric features. This command consumes existing embeddings:
 
@@ -41,11 +33,6 @@ vegbench embeddings --benchmark reproducibility/a_make_benchmark/ii_split/benchm
 Defaults: all eight hierarchy levels (formation class through association),
 linear probes, full training budget, seeds `0 1 2`, and `fixed_all_years`.
 This produces 24 probe runs. Use `--targets alliance` for an alliance-only run.
-
-Parquet features default to `feature_0`, `feature_1`, …; use `--feature-prefix A`
-for AlphaEarth's existing `A00`–`A63` columns. Add `--mode check` to validate
-either route without training or writing results. See the
-[inference guide](inference/README.md) for formats, an AlphaEarth example, and outputs.
 
 ## Optional model contributions
 
