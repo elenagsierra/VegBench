@@ -150,10 +150,9 @@ random_forest, knn, nearest_neighbors, and lightgbm. Use space-separated values
 to select the grid. The AlphaEarth example above explicitly selects alliance;
 omit `--targets alliance` to use the full default hierarchy.
 
-Use `--mode plan` to inspect the grid and `--mode check` to also validate embedding
-coverage without training or writing files. `--fix-hyperparameters` uses the
-existing fixed probe settings instead of validation search. `--csv-only` omits
-model files. Existing run directories require `--overwrite` to train again.
+Use `--mode check` to validate embedding coverage without training or writing files. 
+`--fix-hyperparameters` uses the existing fixed probe settings instead of tuning on the validation set. 
+`--csv-only` omits model files. Existing run directories require `--overwrite` to train again.
 
 Temporal regimes require `SurveyDate` or the release's `survey_year_ge_2017`
 column, and use budget 1. Supply fixed and coregistered embedding files in
@@ -179,12 +178,12 @@ from models using other data, without adding a model folder to the repository.
 
 ## Outputs and implementation
 
-Prediction evaluation writes `run_metrics.csv`, `metrics.json` with input hashes
-and training membership, and per-cohort confusion matrices under `--output-dir`.
+Prediction evaluation writes `run_metrics.csv`, `metrics.json`, 
+and per-cohort confusion matrices under `--output-dir`.
 Metrics include precision, recall, F1, balanced/chance-adjusted balanced accuracy,
 available top-k accuracy, and applicable hierarchical F1 and alliance AA scores.
 
-Embedding runs save the existing research artifacts: configuration, class mapping,
+Embedding runs save the configuration, class mapping,
 training IDs, hyperparameter search/selection, train/validation/test prediction
 CSVs, and optionally `model.joblib`. They then run the existing numerical analysis.
 
@@ -198,10 +197,4 @@ OUTPUT_ROOT/
 The source is in `inference/src/vegbench/`: `cli.py`, `benchmark.py`,
 `predictions.py`, and `embeddings.py`. Packaging maps the existing
 `reproducibility/c_run_prediction/` and `d_analyze_results/` Python modules to
-`vegbench.core` and `vegbench.analysis`. Both interfaces execute the same protocol,
-probe training, and scoring functions. Tests are in `inference/tests/`.
-
-The base install contains numerical evaluation dependencies. `[embeddings]` adds
-probe/input dependencies. The full reproduction environment remains the default
-`uv` dependency group, so existing `uv run path/to/script.py` workflows retain
-their model-generation dependencies.
+`vegbench.core` and `vegbench.analysis`.
