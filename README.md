@@ -1,4 +1,5 @@
 ![VegBench](./media/VegBenchHeaderDark.svg)
+[Website](https://vegbench.csail.mit.edu) | [Paper](https://arxiv.org/abs/2612.40122)
 # Run Inference
 ## Quick Start
 
